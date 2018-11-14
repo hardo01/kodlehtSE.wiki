@@ -1,0 +1,1 @@
+tekkinud raskused:
